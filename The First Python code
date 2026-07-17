@@ -1,0 +1,5 @@
+import random
+print ("Omkar is good boy ") 
+Print ("Omkar", 3,9,9,6, sep ="|" ) 
+#This all success credit to code with harry 
+
